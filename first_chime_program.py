@@ -16,4 +16,6 @@ chime.theme("material")
 for i in range(3):
     chime.info()
     time.sleep(0.5)
-    
+
+# the for loop is a little bit unnessessary here because of how you can use "sync" here, making it work(didn't work because of sinc=False)
+
